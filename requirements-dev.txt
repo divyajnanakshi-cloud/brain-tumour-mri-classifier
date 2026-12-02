@@ -1,0 +1,8 @@
+-r requirements.txt
+pytest>=8.0
+# Extra libraries used by notebooks/brain_tumour.ipynb
+pandas>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+imutils>=0.5.4
