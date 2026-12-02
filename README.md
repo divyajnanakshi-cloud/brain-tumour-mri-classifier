@@ -170,6 +170,7 @@ All numbers below are copied from the outputs saved in [`notebooks/brain_tumour.
 
 ## References and acknowledgements
 
+- Built as a team project; the original app is at [sinchana-kt/Braintumorapp](https://github.com/sinchana-kt/Braintumorapp). This repository is a cleaned-up, documented and tested version of that work.
 - Dataset: [Brain MRI Images for Brain Tumor Detection](https://www.kaggle.com/datasets/navoneel/brain-mri-images-for-brain-tumor-detection) (Kaggle, `yes`/`no` folders).
 - Simonyan and Zisserman, *Very Deep Convolutional Networks for Large-Scale Image Recognition* (VGG), 2014. Pretrained ImageNet weights via `tf.keras.applications`.
 - Selvaraju et al., *Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization*, ICCV 2017.
